@@ -13,11 +13,6 @@ Win + R  키를 눌러 shell:startup 를 입력하여 거기에 바로가기를 
 
 
 
-
-
-
-
-
 #SingleInstance Force
 #NoEnv
 SetWorkingDir %A_ScriptDir%
@@ -282,4 +277,5 @@ Capslock & b::ShiftAltTab
 
 Capslock & n::AltTab
    Return   
+
 
